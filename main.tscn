@@ -1,0 +1,298 @@
+[gd_scene format=3 uid="uid://iwhr6rekrc62"]
+
+[ext_resource type="Script" uid="uid://dpkge3q7alvpj" path="res://scripts/ui.gd" id="1_1bvp3"]
+[ext_resource type="PackedScene" uid="uid://bklff0vbmpvxx" path="res://head.tscn" id="1_ig7tw"]
+[ext_resource type="Script" uid="uid://ctrrgpekw1d65" path="res://scripts/color_picker.gd" id="2_0xm2m"]
+[ext_resource type="Texture2D" uid="uid://scd0dmst0out" path="res://assets/UI/Illustration4.webp" id="2_h2yge"]
+
+[node name="UI" type="Control" unique_id=480299059]
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_top = 108.0
+offset_bottom = 108.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+script = ExtResource("1_1bvp3")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=210288801]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -155.0
+offset_top = -302.0
+offset_right = 225.0
+offset_bottom = 83.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 231
+
+[node name="Avatar" parent="HBoxContainer" unique_id=1079145976 instance=ExtResource("1_ig7tw")]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="Selectors" type="VBoxContainer" parent="HBoxContainer" unique_id=612098334]
+layout_mode = 2
+theme_override_constants/separation = 3
+
+[node name="HEAD" type="HBoxContainer" parent="HBoxContainer/Selectors" unique_id=1241683002 groups=["options"]]
+layout_mode = 2
+
+[node name="Left" type="TextureButton" parent="HBoxContainer/Selectors/HEAD" unique_id=1784762828]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+texture_normal = ExtResource("2_h2yge")
+ignore_texture_size = true
+stretch_mode = 5
+flip_h = true
+flip_v = true
+
+[node name="Label" type="Label" parent="HBoxContainer/Selectors/HEAD" unique_id=1519813219]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Head"
+horizontal_alignment = 1
+uppercase = true
+
+[node name="Right" type="TextureButton" parent="HBoxContainer/Selectors/HEAD" unique_id=803286708]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+texture_normal = ExtResource("2_h2yge")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="NECK" type="HBoxContainer" parent="HBoxContainer/Selectors" unique_id=1082013670 groups=["options"]]
+layout_mode = 2
+
+[node name="Left" type="TextureButton" parent="HBoxContainer/Selectors/NECK" unique_id=456487903]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+texture_normal = ExtResource("2_h2yge")
+ignore_texture_size = true
+stretch_mode = 5
+flip_h = true
+flip_v = true
+
+[node name="Label" type="Label" parent="HBoxContainer/Selectors/NECK" unique_id=2015524843]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Neck"
+horizontal_alignment = 1
+uppercase = true
+
+[node name="Right" type="TextureButton" parent="HBoxContainer/Selectors/NECK" unique_id=1540226877]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+texture_normal = ExtResource("2_h2yge")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="HAIR" type="HBoxContainer" parent="HBoxContainer/Selectors" unique_id=1730098025 groups=["options"]]
+layout_mode = 2
+
+[node name="Left" type="TextureButton" parent="HBoxContainer/Selectors/HAIR" unique_id=1609807327]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+texture_normal = ExtResource("2_h2yge")
+ignore_texture_size = true
+stretch_mode = 5
+flip_h = true
+flip_v = true
+
+[node name="Label" type="Label" parent="HBoxContainer/Selectors/HAIR" unique_id=602455571]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Hair"
+horizontal_alignment = 1
+uppercase = true
+
+[node name="Right" type="TextureButton" parent="HBoxContainer/Selectors/HAIR" unique_id=797342068]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+texture_normal = ExtResource("2_h2yge")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="NOSE" type="HBoxContainer" parent="HBoxContainer/Selectors" unique_id=1373764844 groups=["options"]]
+layout_mode = 2
+
+[node name="Left" type="TextureButton" parent="HBoxContainer/Selectors/NOSE" unique_id=1045086027]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+texture_normal = ExtResource("2_h2yge")
+ignore_texture_size = true
+stretch_mode = 5
+flip_h = true
+flip_v = true
+
+[node name="Label" type="Label" parent="HBoxContainer/Selectors/NOSE" unique_id=608996195]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Nose"
+horizontal_alignment = 1
+uppercase = true
+
+[node name="Right" type="TextureButton" parent="HBoxContainer/Selectors/NOSE" unique_id=12107317]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+texture_normal = ExtResource("2_h2yge")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="BROWS" type="HBoxContainer" parent="HBoxContainer/Selectors" unique_id=1532142021 groups=["options"]]
+layout_mode = 2
+
+[node name="Left" type="TextureButton" parent="HBoxContainer/Selectors/BROWS" unique_id=1875588446]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+texture_normal = ExtResource("2_h2yge")
+ignore_texture_size = true
+stretch_mode = 5
+flip_h = true
+flip_v = true
+
+[node name="Label" type="Label" parent="HBoxContainer/Selectors/BROWS" unique_id=1294486003]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Brows"
+horizontal_alignment = 1
+uppercase = true
+
+[node name="Right" type="TextureButton" parent="HBoxContainer/Selectors/BROWS" unique_id=1683173321]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+texture_normal = ExtResource("2_h2yge")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="EYES" type="HBoxContainer" parent="HBoxContainer/Selectors" unique_id=1165290191 groups=["options"]]
+layout_mode = 2
+
+[node name="Left" type="TextureButton" parent="HBoxContainer/Selectors/EYES" unique_id=1736744696]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+texture_normal = ExtResource("2_h2yge")
+ignore_texture_size = true
+stretch_mode = 5
+flip_h = true
+flip_v = true
+
+[node name="Label" type="Label" parent="HBoxContainer/Selectors/EYES" unique_id=1543151431]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Eyes"
+horizontal_alignment = 1
+uppercase = true
+
+[node name="Right" type="TextureButton" parent="HBoxContainer/Selectors/EYES" unique_id=1067208254]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+texture_normal = ExtResource("2_h2yge")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="MOUTH" type="HBoxContainer" parent="HBoxContainer/Selectors" unique_id=308076168 groups=["options"]]
+layout_mode = 2
+
+[node name="Left" type="TextureButton" parent="HBoxContainer/Selectors/MOUTH" unique_id=1043581956]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+texture_normal = ExtResource("2_h2yge")
+ignore_texture_size = true
+stretch_mode = 5
+flip_h = true
+flip_v = true
+
+[node name="Label" type="Label" parent="HBoxContainer/Selectors/MOUTH" unique_id=2134231155]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Mouth"
+horizontal_alignment = 1
+uppercase = true
+
+[node name="Right" type="TextureButton" parent="HBoxContainer/Selectors/MOUTH" unique_id=1830706589]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+texture_normal = ExtResource("2_h2yge")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="HSeparator" type="HSeparator" parent="HBoxContainer/Selectors" unique_id=339410702]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="ColorPickers" type="MarginContainer" parent="HBoxContainer/Selectors" unique_id=1289638210]
+layout_mode = 2
+theme_override_constants/margin_left = 15
+
+[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer/Selectors/ColorPickers" unique_id=1114930694]
+layout_mode = 2
+size_flags_horizontal = 0
+
+[node name="SkinTone" type="HBoxContainer" parent="HBoxContainer/Selectors/ColorPickers/VBoxContainer" unique_id=2038310275]
+layout_mode = 2
+size_flags_horizontal = 5
+
+[node name="SkinPicker" type="ColorPickerButton" parent="HBoxContainer/Selectors/ColorPickers/VBoxContainer/SkinTone" unique_id=816169928]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(25, 0)
+layout_mode = 2
+color = Color(0.76413476, 0.56384176, 0.49840778, 1)
+edit_alpha = false
+edit_intensity = false
+script = ExtResource("2_0xm2m")
+
+[node name="Label" type="Label" parent="HBoxContainer/Selectors/ColorPickers/VBoxContainer/SkinTone" unique_id=1214165843]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Skin Tone"
+horizontal_alignment = 1
+
+[node name="EyeColor" type="HBoxContainer" parent="HBoxContainer/Selectors/ColorPickers/VBoxContainer" unique_id=1298694560]
+layout_mode = 2
+size_flags_horizontal = 5
+
+[node name="EyePicker" type="ColorPickerButton" parent="HBoxContainer/Selectors/ColorPickers/VBoxContainer/EyeColor" unique_id=1738457583]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(25, 0)
+layout_mode = 2
+color = Color(0.31924334, 0.48387462, 0.2554605, 1)
+edit_alpha = false
+edit_intensity = false
+script = ExtResource("2_0xm2m")
+body_part = 1
+
+[node name="Label" type="Label" parent="HBoxContainer/Selectors/ColorPickers/VBoxContainer/EyeColor" unique_id=1146297615]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Eye Color"
+horizontal_alignment = 1
+
+[node name="HairColor" type="HBoxContainer" parent="HBoxContainer/Selectors/ColorPickers/VBoxContainer" unique_id=760554643]
+layout_mode = 2
+size_flags_horizontal = 5
+
+[node name="HairPicker" type="ColorPickerButton" parent="HBoxContainer/Selectors/ColorPickers/VBoxContainer/HairColor" unique_id=1131148554]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(25, 0)
+layout_mode = 2
+color = Color(0.5284056, 0.22262374, 0.13485008, 1)
+edit_alpha = false
+edit_intensity = false
+script = ExtResource("2_0xm2m")
+body_part = 2
+
+[node name="Label" type="Label" parent="HBoxContainer/Selectors/ColorPickers/VBoxContainer/HairColor" unique_id=1353719356]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Hair Color"
+horizontal_alignment = 1
